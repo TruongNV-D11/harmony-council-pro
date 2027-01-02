@@ -1,20 +1,20 @@
 {
   "https://www.vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/winning-number-power-535": {
-    "fails": 13,
+    "fails": 14,
     "last_status": "http_403",
-    "cooldown_until": 1798874231.7934024,
-    "updated_at": "2027-01-01T22:17:11+07:00"
+    "cooldown_until": 1798955952.1696143,
+    "updated_at": "2027-01-02T20:59:12+07:00"
   },
   "https://www.vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/winning-number-mega-645": {
-    "fails": 13,
+    "fails": 14,
     "last_status": "http_403",
-    "cooldown_until": 1798874231.8381038,
-    "updated_at": "2027-01-01T22:17:11+07:00"
+    "cooldown_until": 1798955952.4775949,
+    "updated_at": "2027-01-02T20:59:12+07:00"
   },
   "https://www.vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/winning-number-655": {
-    "fails": 13,
+    "fails": 14,
     "last_status": "http_403",
-    "cooldown_until": 1798874231.8766887,
-    "updated_at": "2027-01-01T22:17:11+07:00"
+    "cooldown_until": 1798955952.5239468,
+    "updated_at": "2027-01-02T20:59:12+07:00"
   }
 }
